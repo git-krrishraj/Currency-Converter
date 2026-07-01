@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Currency Converter</title>
+</head>
+<body>
+    <form>
+    <div class="container">
+    <div class="heading">
+        <h2>Currency Converter</h2>
+    </div>
+    <div class="from">
+        <label for="frominp">From</label>
+        <select id="frominp" name="select1">
+            
+        </select>
+        <div class="flag">
+        <img src="https://flagsapi.com/IN/flat/64.png">
+        </div>
+    </div>
+    <div class="exchangeimg">
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+    </div>
+    <div class="to">
+        <label for="toinp">To</label>
+        <select id="toinp" name="select1">
+    
+        </select>
+          <div class="flag">
+        <img src="https://flagsapi.com/US/flat/64.png">
+        </div>
+    </div>
+    <div class="amount">
+        <p>1 dollars = xyz rupees</p>
+        <label for="amountinp">Enter your amount</label>
+        <input type="text" id="amountinp">
+    </div>
+    <button type="submit" id="btn">Get exchange rate</button>
+    </div>
+    </form>
+    <script src="script4.js"></script>
+</body>
+</html>
